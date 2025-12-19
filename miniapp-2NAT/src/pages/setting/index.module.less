@@ -1,0 +1,124 @@
+.alarm{
+display: flex;;
+    // width: 686rpx;
+    margin-left: 32rpx;
+    margin-right: 32rpx;
+    height: 172rpx;
+    background: #FFFFFF;
+    box-shadow: 0rpx 0rpx 17rpx 0rpx rgba(0,0,0,0.03);
+    border-radius: 16rpx 16rpx 16rpx 16rpx;
+    padding-left: 32rpx;
+    padding-right: 32rpx;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 32rpx;
+
+
+.leftView{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    .leftViewtextview{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 24rpx;
+        
+
+    }
+}
+
+.rightView{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+}
+
+.leftView111{
+    width: 10px;
+}
+
+.demo-checkbox-inline {
+    margin: 10px 0 0 20px;
+    display: inline-block !important;
+    font-family: PingFang SC, PingFang SC;
+font-weight: 400;
+font-size: 28rpx;
+color: #141515;
+line-height: 48rpx;
+text-align: left;
+font-style: normal;
+text-transform: none;
+  }
+  .demo-checkbox-inlin1{
+    display: inline-block !important;
+    margin: 10px 10px 0 20px !important;
+    font-family: PingFang SC, PingFang SC !important;
+// font-weight: 400;
+font-size: 28rpx !important;
+color: #141515 !important;
+// line-height: 48rpx;
+// text-align: left;
+// font-style: normal;
+// text-transform: none;
+  }
+
+  .leftViewtextview2{
+    font-family: PingFang SC, PingFang SC;
+    font-weight: 400;
+    font-size: 28rpx;
+    color: #141515;
+    line-height: 48rpx;
+    text-align: left;
+    font-style: normal;
+    text-transform: none;
+}
+.leftViewtextview1{
+    font-family: PingFang SC, PingFang SC;
+    font-weight: 500;
+    font-size: 32rpx;
+    color: #141515;
+    line-height: 32rpx;
+    text-align: left;
+    font-style: normal;
+    text-transform: none;
+    margin-left: 28rpx;
+}
+
+.loadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(0, 0, 0, 0.1); // 浅灰背景轨道
+  border-top-color: #3498db;           // 蓝色旋转指示器
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.loadingText {
+  color: white;
+  margin-top: 16px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

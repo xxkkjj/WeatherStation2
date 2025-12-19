@@ -1,0 +1,163 @@
+/* 页面背景 */
+.background {
+  // background: linear-gradient(180deg, rgba(191, 228, 255, 1) 20%, rgba(255, 255, 255, 1) 100%);
+  width: 750rpx;
+  height: 1448rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 头部 */
+.view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  // background-color: #efefef;
+}
+
+.up {
+  height: 116rpx;
+  width: 100%;
+  margin-top: 88rpx;
+  display: flex;
+  flex-direction: row;
+}
+
+.up_font1 {
+  margin-top: 32rpx;
+  margin-left: 120rpx;
+  font-size: 32rpx;
+  display: flex;
+  flex-direction: row;
+}
+
+.up_font2 {
+  margin-top: 32rpx;
+  width: 32rpx;
+  height: 32rpx;
+}
+
+/* 中部 */
+.middle {
+  height: 614rpx;
+  width: 686rpx;
+  background-color: #FFFFFF;
+  border: 1px solid #0090FF;
+  margin-left: 32rpx;
+  margin-right: 32rpx;
+  border-radius: 8px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  margin-left: 207rpx;
+  margin-top: 32rpx;
+  height: 72rpx;
+  width: 278rpx;
+  border-radius: 75pt;
+  background-color: #F3F5F7;
+}
+
+.button_item, .button_item_click {
+  text-align: center;
+  height: 56rpx;
+  width: 128rpx;
+  font-size: 32rpx;
+  border-radius: 50pt;
+  margin: 8rpx;
+  padding-top: 5rpx;
+}
+
+.button_item_click {
+  color: #01ABE8;
+  background-color: #FFFFFF;
+}
+
+/* 图表 */
+.chartbox {
+  margin-top: 60rpx;
+  height: 320rpx;
+  width: 100%;
+}
+
+.chartTitle {
+  font-size: 22rpx;
+  margin-left: 10rpx;
+  font-weight: lighter;
+}
+
+/* 底部 */
+.bottom {
+  height: 92rpx;
+  width: 686rpx;
+  margin-top: 24rpx;
+  margin-left: 32rpx;
+  background-color: #F1F9FF;
+  border: 1px solid #0090FF;
+  border-radius: 8rpx;
+  display: flex;
+  flex-direction: row;
+}
+
+.bottom_text {
+  margin-top: 24rpx;
+  margin-left: 192rpx;
+  font-size: 32rpx;
+  text-align: center; /* 修正了 text-align 的值 */
+}
+
+/* 箭头 */
+.arrowdown, .arrowleft, .arrowright {
+  position: relative;
+  width: 20rpx;
+  height: 20rpx;
+  display: inline-block;
+}
+
+.arrowdown {
+  margin-left: 22rpx;
+  transform: rotate(-90deg);
+}
+
+.arrowleft {
+  margin-top: 35rpx;
+  margin-left: 32rpx;
+  transform: rotate(0deg);
+}
+
+.arrowright {
+  margin-top: 33rpx;
+  margin-left: 230rpx;
+  transform: rotate(-180deg);
+}
+
+.arrowdown::before, .arrowdown::after,
+.arrowleft::before, .arrowleft::after,
+.arrowright::before, .arrowright::after {
+  content: '';
+  position: absolute;
+  width: 14rpx; /* 统一线的长度 */
+  height: 2rpx; /* 统一线的粗细 */
+  background: black;
+  transform-origin: left;
+}
+
+.arrowdown::after, .arrowleft::after, .arrowright::after {
+  width: 16rpx; /* 特定箭头的线长度，如果需要不同可以单独设置 */
+}
+
+.arrowdown::before, .arrowleft::before, .arrowright::before {
+  transform: rotate(-45deg);
+  top: 8rpx;
+  left: 6rpx;
+}
+
+.arrowdown::after, .arrowleft::after, .arrowright::after {
+  transform: rotate(45deg);
+  top: 8rpx;
+  left: 5rpx;
+}

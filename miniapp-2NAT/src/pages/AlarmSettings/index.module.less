@@ -1,0 +1,202 @@
+.view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #efefef;
+}
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.space-around {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+//页面
+.background{
+  background: linear-gradient(180deg, #ebf4ff 20%, rgba(255,255,255,1) 100%);
+  width: 750rpx;
+  height: 1624rpx;
+  display: flex;
+  flex-direction: column;
+}
+//头部
+.up{
+  height: 326rpx;
+  width: 100%;
+  // background-color: red;
+  // margin-top: 88rpx;
+  display: flex;
+  flex-direction: column;
+}
+.top{
+  height: 88rpx;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  // background: red
+}
+.icon1{
+  margin-left: 32rpx;
+  margin-top: 28rpx;
+  height: 32rpx;
+  width: 32rpx;
+}
+.title{
+  margin-top: 20rpx;
+  margin-left: 240rpx;
+  font-size: 36rpx;
+}
+.timeView {
+  margin-top: 62rpx;
+  margin-left: 124rpx;
+  width: 500rpx;
+  height: 128rpx;
+  background-color: #288afb;
+  border-radius: 40rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  position: relative; // 确保 Picker 可以覆盖整个区域
+}
+
+.timePicker {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.AmOrPm {
+  margin-top: 26rpx;
+  // margin-left: 64rpx;
+  width: 40rpx;
+  height: 38rpx;
+  color: #FFFFFF;
+  font-size: 28rpx;
+}
+
+.hour {
+  margin-left: 24rpx;
+  margin-top: 18rpx;
+  height: 90rpx;
+  width: 78rpx;
+  color: #FFFFFF;
+  font-size: 68rpx;
+}
+
+.colon {
+  margin-left: 54rpx;
+  margin-top: 18rpx;
+  height: 90rpx;
+  width: 9rpx;
+  color: #FFFFFF;
+  font-size: 68rpx;
+}
+
+.min {
+  margin-left: 54rpx;
+  margin-top: 18rpx;
+  height: 90rpx;
+  width: 78rpx;
+  color: #FFFFFF;
+  font-size: 68rpx;
+}
+
+
+.cycle {
+  margin-left: 32rpx;
+  width: 686rpx;
+  border-radius: 16rpx;
+  background-color: #FFFFFF;
+  box-sizing: border-box;
+  padding-bottom: 16rpx;
+}
+
+.cycle_title {
+  height: 80rpx;
+  width: 100%;
+  border-bottom: 1rpx solid #F1F1F1;
+  display: flex;
+  align-items: center;
+  padding-left: 30rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+/* 通用项：星期 + Switch */
+.cycle_item,
+.cycle_itemd {
+  height: 92rpx;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30rpx;
+  box-sizing: border-box;
+  border-bottom: 1rpx solid #F1F1F1;
+  background-color: #FFFFFF;
+}
+
+/* ❗最后一项不显示底部横线 */
+.cycle_item:last-child,
+.cycle_itemd:last-child {
+  border-bottom: none;
+}
+
+/* 左侧文字 */
+.cycle_text,
+.cycle_textd {
+  font-size: 32rpx;
+  color: #333333;
+  flex-shrink: 0;
+}
+
+/* 右侧 Switch */
+.cycle_check,
+.cycle_checkd {
+  height: 32rpx;
+  width: 32rpx;
+  flex-shrink: 0;
+}
+
+.otherOption{
+  height: 96rpx;
+  width: 686rpx;
+  margin-top: 24rpx;
+  margin-left: 32rpx;
+  background-color: #FFFFFF;
+  border-radius: 16rpx 16rpx 16rpx 16rpx;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+}
+.icon2{
+  height: 48rpx;
+  width: 48rpx;
+  // margin-top: 24rpx;
+  margin-left: 32rpx;
+}
+.text0{
+  height: 48rpx;
+  width: 128rpx;
+  margin-left: 24rpx;
+}
+.coptions{
+  height: 48rpx;
+  width: auto;
+  margin-left: 338rpx;
+  font-weight: lighter;
+}

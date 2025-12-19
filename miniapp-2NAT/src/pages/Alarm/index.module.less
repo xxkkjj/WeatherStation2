@@ -1,0 +1,92 @@
+.alarm{
+display: flex;
+    // width: 686rpx;
+    margin-left: 32rpx;
+    margin-right: 32rpx;
+    height: 172rpx;
+    background: #FFFFFF;
+    box-shadow: 0rpx 0rpx 17rpx 0rpx rgba(0,0,0,0.03);
+    border-radius: 16rpx 16rpx 16rpx 16rpx;
+    padding-left: 32rpx;
+    padding-right: 32rpx;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 32rpx;
+
+
+.leftView{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    .leftViewtextview{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 24rpx;
+        .leftViewtextview1{
+            font-family: MiSans, MiSans;
+            font-weight: 400;
+            font-size: 56rpx;
+            color: #141515;
+            line-height: 66rpx;
+            text-align: center;
+            font-style: normal;
+            text-transform: none;
+        }
+
+        .leftViewtextview2 {
+          font-family: PingFang SC, PingFang SC;
+          font-weight: 400;
+          font-size: 26rpx;
+          color: #9E9EA0;
+          line-height: 26rpx;
+          text-align: center;
+          font-style: normal;
+          text-transform: none;
+          
+          white-space: nowrap; /* 防止文本换行 */
+          overflow: hidden;    /* 隐藏溢出部分 */
+          text-overflow: ellipsis; /* 溢出部分显示省略号 */
+          max-width: 100%; /* 限制最大宽度 */
+        }
+        .leftViewtextview2Wrap {
+          font-family: PingFang SC, PingFang SC;
+          font-weight: 400;
+          font-size: 26rpx;
+          color: #9E9EA0;
+          line-height: 30rpx;
+          text-align: left;          /* ✅ 左对齐 */
+          font-style: normal;
+          text-transform: none;
+
+          white-space: normal;       /* ✅ 允许换行 */
+          overflow: visible;         
+          text-overflow: unset;
+
+          display: inline-block;
+          margin-right: 8rpx;
+          margin-bottom: 6rpx;
+          max-width: 100%;
+          word-break: break-word;
+        }
+
+          
+          @media (max-width: 500px) {
+            .leftViewtextview2 {
+              font-size: 20rpx; /* 小屏幕时调整字体大小 */
+            }
+          }
+          
+          @media (max-width: 350px) {
+            .leftViewtextview2 {
+              font-size: 16rpx; /* 更小屏幕时进一步减小字体 */
+            }
+          }
+          
+    }
+}
+
+
+}

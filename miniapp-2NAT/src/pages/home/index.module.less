@@ -1,0 +1,920 @@
+.text {
+  margin-left: 16rpx;
+  margin-top: 100px;
+
+}
+
+// .home {
+//   display: flex;
+//   flex-wrap: wrap;
+//   justify-content: center;
+//   width: 100%;
+// }
+
+.v1 {
+  width: 100%;
+//   // height: 100%;
+//   // background-color: #f00;
+
+height: 53vh;
+
+// width: auto;
+// height: auto;
+}
+
+.v2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  height: 40px;
+  margin-top: 35rpx;
+
+  .v2text {
+    font-size: 16px;
+    color: #fff;
+    line-height: 19px;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    // justify-content: center;
+    width: 100%;
+    margin-left: 15%;
+  }
+
+  .icon {
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+  }
+}
+
+.v3 {
+  display: flex;
+  // margin-left: 82rpx;
+  // margin-top: 20rpx;
+  width: 238rpx;
+  height: 56rpx;
+  background: #ECF3FE;
+  border-radius: 84rpx 84rpx 84rpx 84rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  .logo {
+    width: 32rpx;
+    height: 32rpx;
+    margin-left: 20rpx;
+  }
+
+  .text {
+    margin-left: 3rpx;
+    height: 32rpx;
+    margin-top: 0px;
+    font-size: 32rpx;
+    color: #596064;
+    line-height: 38rpx;
+
+  }
+}
+
+.v4 {
+  // margin-top: 15rpx;
+  // margin-left:36rpx;
+  width: 248rpx;
+  height: 248rpx;
+  position: relative;
+  top: -20px;
+  left: 20px;
+
+  .icon {
+    width: 100%;
+    height: 100%;
+  }
+
+  .text1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 17rpx;
+  }
+}
+
+.vv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  .leftView {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .rightView {
+    // margin-left:50rpx;
+    // margin-top: 51px;
+    flex-wrap: wrap;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+  }
+}
+
+.v5 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+  margin-top: 20rpx;
+
+  .text2 {
+    font-family: SF UI Text, SF UI Text;
+    font-weight: 400;
+    font-size: 32rpx;
+    color: #FFFFFF;
+    line-height: 38rpx;
+    text-shadow: 0px 0px 3px rgba(0, 118, 204, 0.73);
+    text-align: center;
+    font-style: normal;
+    text-transform: none;
+  }
+
+  .v6 {
+    display: flex;
+    align-items: center;
+
+    .icon1 {
+      width: 28rpx;
+      height: 28rpx;
+    }
+
+    .text3 {
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 54rpx;
+      color: #FFFFFF;
+      line-height: 63rpx;
+      text-shadow: 0px 0px 3px rgba(0, 118, 204, 0.73);
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+
+    .text4 {
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 24rpx;
+      color: #FFFFFF;
+      line-height: 28rpx;
+      text-shadow: 0px 0px 3px rgba(0, 118, 204, 0.73);
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+      margin-top: 20rpx;
+    }
+  }
+}
+
+.vv1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .vv11 {
+    display: flex;
+    flex-direction: column;
+    // margin-left: 10rpx;
+    // margin-top: 50rpx;
+
+    .icon2 {
+      width: 56rpx;
+      height: 56rpx;
+      // margin-left: 44rpxs;
+    }
+
+    .text5 {
+      font-family: SF UI Display, SF UI Display;
+      font-weight: 400;
+      font-size: 40rpx;
+      color: #FFFFFF;
+      line-height: 47rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+
+    .vv12 {
+      display: flex;
+      align-items: center;
+
+      .icon3 {
+        margin-left: 40rpx;
+        width: 48rpx;
+        height: 24rpx;
+      }
+    }
+  }
+}
+
+// 室内
+/* 室内部分 */
+.vv2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center; // 修改为center而不是stretch，避免子元素过度拉伸
+  margin-top: 32rpx;
+
+  .leftView, .rightView {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    margin-left: 30rpx;
+  }
+
+  .rowAlign {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+
+  }
+
+  .indoorInteger {
+    font-size: 70rpx; // 减小字体大小
+    line-height: 70rpx; // 减小行高
+    font-family: MiSans;
+    font-weight: 400;
+    color: #ffffff;
+    margin-left: 5rpx;
+  }
+
+  .indoorDecimal {
+    font-size: 30rpx;
+    line-height: 30rpx;
+    position: absolute;
+    bottom: -3;
+    left: 6rpx;
+    color: #ffffff;
+  }
+
+  .indoorUnit {
+    font-size: 30rpx;
+    line-height: 60rpx;
+    position: absolute;
+    bottom: 20rpx;
+    left: 0;
+    color: #ffffff;
+  }
+}
+
+
+
+
+.vv3 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20rpx;
+
+  .leftView {
+    display: flex;
+
+    .icon4 {
+      width: 40rpx;
+      height: 40rpx;
+    }
+
+    .text6 {
+      font-family: SF UI Text, SF UI Text;
+      font-weight: 400;
+      font-size: 32rpx;
+      color: #FFFFFF;
+      line-height: 38rpx;
+      text-shadow: 0px 0px 3px rgba(0, 118, 204, 0.73);
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+  }
+
+  .rightView {
+    display: flex;
+
+    .text6 {
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 36rpx;
+      color: #FFFFFF;
+      line-height: 42rpx;
+      text-shadow: 0px 0px 3px rgba(0, 118, 204, 0.73);
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+
+    .text7 {
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 24rpx;
+      color: #FFFFFF;
+      line-height: 28rpx;
+      text-shadow: 0px 0px 3px rgba(0, 118, 204, 0.73);
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+      margin-top: 8rpx;
+    }
+  }
+}
+
+
+//顶部item
+.vv40 {
+  height: 260rpx;
+  display: flex;
+  flex-direction: column;
+  margin-top: 360rpx;
+  border-radius: 30rpx 30rpx 0rpx 0rpx;
+  // background-color: #109ffe;
+  .vv410 {
+    display: flex;
+    position: relative;
+    margin-top: 48rpx;
+    width: 100%;
+    // background-color: red;
+    .text8 {
+      font-family: SF UI Text, SF UI Text;
+      font-weight: 400;
+      font-size: 32rpx;
+      color: #494D50;
+      line-height: 38rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  
+    .icon4 {
+      width: 48rpx;
+      height: 24rpx;
+      margin-top: 10rpx;
+      margin-left: auto;
+      margin-right: 165rpx;
+    }
+  }
+}
+
+.iconbattery1 {
+  width: 48rpx;
+  height: 24rpx;
+  position: absolute;
+  right: 60rpx;
+  // top: 30rpx;
+}
+
+.iconbattery2 {
+  width: 48rpx;
+  height: 24rpx;
+  position: absolute;
+  right: 60rpx;
+  // top: 30rpx;
+}
+
+//室外
+/* 室外部分 */
+.vv42 {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  margin-top: 62rpx;
+
+  .leftView, .rightView {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    margin-left: 30rpx;
+  }
+
+  .rowAlign {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    
+  }
+
+  .outdoorInteger {
+    font-size: 90rpx;
+    line-height: 90rpx;
+    font-family: MiSans;
+    font-weight: 400;
+    color: #000000;
+    margin-left: 5rpx;
+  }
+
+  .outdoorDecimal {
+    font-size: 30rpx;
+    line-height: 30rpx;
+    position: absolute;
+    bottom: -3;
+    color: #000000;
+    left: 6rpx;
+  }
+
+  .outdoorUnit {
+    font-size: 30rpx;
+    line-height: 60rpx;
+    position: absolute;
+    bottom: 20rpx;
+    left: 0;
+    color: #000000;
+  }
+}
+
+/* 公共部分 */
+.decimalWrapper {
+  position: relative;
+  height: 70rpx; // 减小固定高度
+  width: 50rpx;
+  margin-left: 0rpx;
+  // background: red;
+}
+
+.arrowWrapper {
+  position: relative;
+  margin-left: 10rpx;
+  height: 59rpx;
+}
+//其他item
+.vv4 {
+  height: 180rpx;
+  width: 95%;
+  display: flex;
+  margin-top: 28rpx;
+  flex-direction: column;
+  border-radius: 16rpx 16rpx 16rpx 16rpx;
+  margin-left: 20rpx;
+
+  .vv41 {
+    display: flex;
+    position: relative;
+    margin-top: 24rpx;
+    width: 100%;
+
+
+    .text8 {
+      font-family: SF UI Text, SF UI Text;
+      font-weight: 400;
+      font-size: 32rpx;
+      color: #494D50;
+      line-height: 38rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .icon4 {
+      width: 48rpx;
+      height: 24rpx;
+      // margin-left: auto;
+      // margin-right: 32rpx;
+    }
+  }
+
+  .vv42 {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    margin-top: 42rpx;
+
+    .leftView {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end;
+
+      .icon4 {
+        width: 72rpx;
+        height: 72rpx;
+      }
+
+      .text6 {
+        font-family: MiSans, MiSans;
+        font-weight: 400;
+        font-size: 70rpx;
+        color: #141515;
+        line-height: 82rpx;
+        text-align: center;
+        font-style: normal;
+        text-transform: none;
+      }
+
+      .vv21 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+
+    .rightView {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end;
+
+    }
+
+    .icon4 {
+      width: 40rpx;
+      height: 40rpx;
+    }
+
+    .text6 {
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 70rpx;
+      color: #141515;
+      line-height: 82rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+
+    .text7 {
+      // margin-top: 10px;
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 40rpx;
+      color: #63686C;
+      line-height: 42rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+
+  }
+}
+
+.vv400 {
+  height: 180rpx;
+  display: flex;
+  margin-top: 28rpx;
+  flex-direction: column;
+
+  .vv41 {
+    display: flex;
+    position: relative;
+    margin-top: 24rpx;
+    width: 100%;
+
+
+    .text8 {
+      font-family: SF UI Text, SF UI Text;
+      font-weight: 400;
+      font-size: 32rpx;
+      color: #494D50;
+      line-height: 38rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .icon4 {
+      width: 48rpx;
+      height: 24rpx;
+      margin-left: auto;
+      margin-right: 32rpx;
+    }
+  }
+
+  .vv42 {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    margin-top: 42rpx;
+
+    .leftView {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end;
+
+      .icon4 {
+        width: 72rpx;
+        height: 72rpx;
+      }
+
+      .text6 {
+        font-family: MiSans, MiSans;
+        font-weight: 400;
+        font-size: 70rpx;
+        color: #141515;
+        line-height: 82rpx;
+        text-align: center;
+        font-style: normal;
+        text-transform: none;
+      }
+
+      .vv21 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+
+    .rightView {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end;
+
+    }
+
+    .icon4 {
+      width: 40rpx;
+      height: 40rpx;
+    }
+
+    .text6 {
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 70rpx;
+      color: #141515;
+      line-height: 82rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+
+    .text7 {
+      // margin-top: 10px;
+      font-family: MiSans, MiSans;
+      font-weight: 400;
+      font-size: 36rpx;
+      color: #63686C;
+      line-height: 42rpx;
+      text-align: center;
+      font-style: normal;
+      text-transform: none;
+    }
+
+  }
+}
+.occo{
+  height: 300rpx;
+  width: 100%;
+  background-color: red;
+}
+
+.vv5 {
+  flex-flow: wrap;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  // margin-top: 140rpx;
+  // margin-bottom: 150rpx;
+  gap: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  height: 360rpx;
+}
+
+// gap: 10px;
+
+.vv51 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 180rpx;
+  background-color: #fff;
+  width: 168rpx;
+  border-radius: 16rpx 16rpx 16rpx;
+  margin-top: 30rpx;
+
+  .icon5 {
+    width: 48rpx;
+    height: 24rpx;
+    margin-top: 14rpx;
+  }
+  .icon4{
+    margin-top: 28rpx;
+    width: 48rpx;
+    height: 48rpx;
+  }
+}
+
+.text6 {
+  font-family: SF UI Text, SF UI Text;
+  // font-weight: 400;
+  font-size: 22rpx;
+  color: #000000;
+  line-height: 26rpx;
+  text-align: center;
+  font-style: normal;
+  text-transform: none;
+}
+
+.icon4 {
+  width: 48rpx;
+  height: 24rpx;
+}
+
+.vv53 {
+  display: flex;
+  margin-top: 16rpx;
+
+
+}
+
+.vv6{
+  margin-top: 20rpx;
+  margin-bottom: 150rpx;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+
+// ——————————————————————————————————————————————————————————————
+.iconupdown{
+  position: absolute;
+  left: 0;
+  width: 30rpx;  // 根据图片大小调整
+  height: 30rpx;
+}
+.bottomItem{
+  // margin-top: 50rpx;
+  height: 266rpx;
+  width: 352rpx;
+  border-radius: 16rpx 16rpx 16rpx 16rpx;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+}
+.vv6title{
+  height: 40rpx;
+  width: 100%;
+  margin-top: 24rpx;
+  // margin-left: 96rpxs;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+}
+.icon6{
+  height: 24rpx;
+  width: 48rpx;
+  margin-left: 34rpx;
+  // background-color:greenyellow;
+}
+.vv6middle{
+  margin-top: 16rpx;
+  width: 100%;
+  height: 26rpx;
+  // background-color: yellow;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.vv6icons{
+  margin-top: 16rpx;
+  width: 100%;
+  height: 48rpx;
+  // background-color: yellow;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.vv6icon1{
+  height: 48rpx;
+  width: 48rpx;
+  margin-left: 16rpx;
+}
+.vv6icon2{
+  height: 48rpx;
+  width: 48rpx;
+  margin-left: 48rpx;
+}
+.vv6data{
+  margin-top: 16rpx;
+  width: 100%;
+  height: 60rpx;
+  // background-color: yellow;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.topicons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;   /* 水平居中 */
+  align-items: center;       /* 垂直居中 */
+  height: auto;            /* 推荐加上高度以确保垂直方向居中有效 */
+  // background-color: red;     /* 可选，用于调试 */
+}
+
+.iconxiao{
+  height: 56rpx;
+  width: 68rpx;
+  margin-left: 144rpxs;
+}
+//————————————————————————————————————
+//轮播图：
+.swiper{
+  margin-top: 200rpx;
+  margin-left: 20rpx;
+  height: 300rpx;
+  width: 180rpx;
+  background-color: #FFFFFF;
+  // align-items: center;
+  border-radius: 16rpx 16rpx 16rpx 16rpx;
+}
+.swiperbox{
+  display: flex;
+  flex-direction: row;
+  // align-items: center;
+}
+.iconsw{
+  height: 60rpx;
+  width: 60rpx;
+  margin-left: 10rpx;
+  margin-top: 20rpx;
+}
+.itemtext{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  // margin-top: 10rpx;
+}
+
+
+@keyframes strong-blink {
+  0%, 100% { opacity: 1; }  /* 完全显示 */
+  50% { opacity: 0; }       /* 完全透明（比0.3更强烈） */
+}
+.blinking {
+  animation: strong-blink 0.6s infinite;
+  animation-delay: var(--blink-delay, 0s); /* 👈 默认从0开始 */
+}
+
+// 滚动图
+.scrollWrapper {
+  padding: 10rpx 5rpx;
+  background-color: #f8f9fb;
+}
+
+.scrollView {
+  background-color: #f8f9fb;
+}
+
+.rowContainer {
+  display: flex;
+  flex-direction: row;
+}
+
+.card {
+  flex-shrink: 0;
+  height: 150rpx;
+  background-color: #fff;
+  border-radius: 8rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 8rpx 0;
+}
+
+.title {
+  font-size: 14rpx;
+  font-weight: 500;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 12rpx;
+  color: #888;
+  margin-bottom: 6rpx;
+}
+
+.image {
+  width: 28rpx;
+  height: 28rpx;
+  margin-bottom: 4rpx;
+}
+
+.value {
+  font-size: 18rpx;
+  font-weight: bold;
+  color: #000;
+}
+
+.unit {
+  font-size: 12rpx;
+  color: #666;
+}
